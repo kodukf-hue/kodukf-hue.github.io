@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.kodukf_hue.twa",
-        "sha256_cert_fingerprints": ["07:98:56:05:E6:A7:E4:87:E9:C0:57:F6:99:47:17:E7:46:53:D1:75:F7:52:F4:8B:C0:88:27:4F:82:80:D4:98"]
+        "sha256_cert_fingerprints": ["07:98:56:05:E6:A7:E4:87:E9:C0:57:F6:99:47:17:E7:46:53:D1:75:F7:52:F4:8B:C0:88:27:4F:82:80:D4:98","3A:B6:32:55:48:4A:DC:DD:35:E7:3E:70:C0:1B:F9:00:A0:B3:E0:28:34:06:B2:15:25:20:51:BA:AE:76:68:6E"]
       }
     }]
